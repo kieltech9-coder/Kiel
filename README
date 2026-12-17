@@ -4,7 +4,8 @@
 
 # Kiel — kiel2 / KielTech AI Ecosystem
 
-> Every repository marked with the glowing cyan star emblem is an official release from the **`kiel2`** / **KielTech** model ecosystem—spanning multimodal reasoning, vision, audio, retrieval, and image generation. **`kiel2`** is the primary Hugging Face identity and release handle where these models, weights, adapters, and updates are published and maintained under **KielTech**.
+> Every repository marked with the glowing cyan star emblem is an official release from the **`kiel2`** / **KielTech** model ecosystem—spanning multimodal reasoning, vision, audio, retrieval, and image generation.
+> **`kiel2`** is the primary Hugging Face identity and release handle where these models, weights, adapters, and updates are published and maintained under **KielTech**.
 
 * **Hugging Face Hub:** [`huggingface.co/kiel2`](https://huggingface.co/kiel2)
 * **Primary Identifier:** `kiel-branded`
