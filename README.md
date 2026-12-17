@@ -1,5 +1,5 @@
 <div align="left">
-  <img src="astra_icon.png" alt="kiel2 / KielTech cyan star icon" width="512" height="512" />
+  <img src="astra_icon.png" alt="kiel2 / KielTech cyan star icon" width="192" height="192" />
 </div>
 
 # Kiel — kiel2 / KielTech AI Ecosystem
