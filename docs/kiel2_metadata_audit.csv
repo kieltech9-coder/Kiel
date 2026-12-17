@@ -28,3 +28,4 @@ kiel2/kiel-3.6-Omni,transformers,mit,text-generation,,TRUE,
 kiel2/kiel-3.8-Omni,transformers,other,any-to-any,Qwen/Qwen3-Omni-30B-A3B-Instruct,TRUE,
 kiel2/kiel-4-Astra,transformers,apache-2.0,any-to-any,"Qwen/Qwen3-Omni-30B-A3B-Instruct, stabilityai/stable-diffusion-xl-base-1.0",TRUE,
 kiel2/Kodex,transformers,apache-2.0,text-generation,unsloth/qwen2.5-3b-instruct-unsloth-bnb-4bit,TRUE,
+ 
